@@ -52,6 +52,27 @@ El notebook [Notebooks/01_revml.ipynb](Notebooks/01_revml.ipynb) contiene una re
 
 4. Selecciona un kernel de Python y ejecuta las celdas en orden.
 
+## Proyecto Web Scraping
+
+La implementación de los módulos M1-M8 se encuentra en `src/`.
+
+```bash
+pip install -r requirements.txt
+pytest -q
+python -m src.main crawl
+```
+
+El comando `crawl` obtiene el catálogo y las fichas, genera `data/urls.csv`,
+descarga HTML en `data/raw/books/`, extrae `data/processed/books_classical.csv`
+y crea una muestra reproducible de 50 fichas.
+
+Para recuperación, cree `data/queries.csv` y
+`data/gold_standard/qrels_50.csv`, luego:
+
+```bash
+python -m src.main retrieve
+```
+
 ## Objetivo
 
 El objetivo es mantener organizada la información de la asignatura para facilitar el estudio, la revisión de contenidos y la entrega de trabajos.
