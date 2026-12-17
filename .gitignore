@@ -28,6 +28,7 @@ htmlcov/
 !.env.example
 
 # Datos y archivos generados localmente
+/data/
 *.tmp
 *.log
 
